@@ -73,7 +73,6 @@ jobs:
             base.header,
             isocalendar,
             languages,
-            notable,
             discussions,
             topics,
             stargazers,
