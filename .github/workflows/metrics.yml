@@ -101,7 +101,6 @@ jobs:
           plugin_topics: yes
           plugin_topics_limit: 0
           plugin_topics_mode: icons
-          plugin_notable: yes
           plugin_discussions: yes
 
           # ─── Stargazers ───────────────────────────────────────────────────────
