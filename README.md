@@ -15,7 +15,7 @@
 ![](./src/header_.png)
 
 <!-- my-ticker -->    
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Square+Peg&size=50&color=019EFF&center=true&vCenter=true&width=500&height=60&lines=Hey%2C+I'm+Richard+Lora;A+Polymath+Technologist)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Square+Peg&size=50&color=019EFF&center=true&vCenter=true&width=500&height=60&lines=Hey%2C+I'm+Richard;A+Polymath+Technologist)](https://git.io/typing-svg)
 
 
 <!-- My Metrics -->    
